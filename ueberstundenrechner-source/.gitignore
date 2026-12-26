@@ -1,31 +1,17 @@
-# Signing keys and secrets
-*.jks
-*.keystore
-*.p12
-*.pfx
-*.pem
-*.key
-keystore.properties
-signing.properties
-.env
-.env.*
-google-services.json
-
-# Local machine and IDE
-local.properties
-.idea/
-*.iml
+node_modules/
+dist/
+build/
 .gradle/
 .kotlin/
+.idea/
+*.iml
+local.properties
 desktop.ini
 .DS_Store
-Thumbs.db
-
-# Dependencies and build output
-node_modules/
-build/
-dist/
-app/release/
+.env*
+*.jks
+*.keystore
+keystore.properties
 *.apk
 *.aab
-*.tsbuildinfo
+app/release/
