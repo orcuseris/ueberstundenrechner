@@ -153,3 +153,8 @@ Die App speichert Timer, Einstellungen, Verlauf und Erinnerungsstatus lokal auf 
 ## Hinweise
 
 Die Feiertage werden anhand des ausgewählten Landes und der ausgewählten Region lokal berechnet. Bei regionalen Sonderregelungen auf Gemeindeebene kann es zusätzliche Abweichungen geben.
+## Web-Oberfläche bearbeiten und neu bauen
+
+Der Quellcode (React + TypeScript) liegt in `web-source/`. Nach Änderungen `build-web.ps1` im Projektordner ausführen. Das Skript baut die Oberfläche und kopiert sie nach `app/src/main/assets/`. Die Dateien dort nicht von Hand bearbeiten.
+
+Voraussetzungen: Node.js LTS und pnpm (`npm install -g pnpm@10.6.5`). Die erste Installation braucht Internet.
