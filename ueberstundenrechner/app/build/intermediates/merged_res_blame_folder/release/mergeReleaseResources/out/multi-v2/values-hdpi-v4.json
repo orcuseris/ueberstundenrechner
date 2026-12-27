@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "de.ueberstundenrechner.app-mergeReleaseResources-22:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\memew\\Desktop\\andriod\\ueberstundenrechner-android\\caches\\9.6.0\\transforms\\1fb4fea752b1ede6ce134b51d3204287\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

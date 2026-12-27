@@ -1,0 +1,9 @@
+de.ueberstundenrechner.app-pngs-0 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\generated\res\pngs\debug
+de.ueberstundenrechner.app-resValues-1 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\generated\res\resValues\debug
+de.ueberstundenrechner.app-updated_navigation_xml-2 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\generated\updated_navigation_xml\debug
+de.ueberstundenrechner.app-packageDebugResources-3 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+de.ueberstundenrechner.app-packageDebugResources-4 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+de.ueberstundenrechner.app-debug-5 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\build\intermediates\merged_res\debug\mergeDebugResources
+de.ueberstundenrechner.app-debug-6 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\src\debug\res
+de.ueberstundenrechner.app-main-7 C:\Users\memew\Desktop\andriod\ueberstundenrechner_clean\app\src\main\res
+gradleHome-0 C:\Users\memew\.gradle

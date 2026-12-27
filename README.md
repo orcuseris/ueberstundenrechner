@@ -9,7 +9,7 @@ Eine Android-App zur Erfassung von Arbeitszeit, Pausen und Überstunden. Die App
 - Überstundenberechnung nach wählbaren Arbeitszeitregeln für Deutschland, Österreich und die Schweiz
 - Unterstützung für normale Arbeitszeit und Gleitzeit
 - Eingabe bereits aufgebauter Überstunden mit lokal gespeichertem Gesamtsaldo
-- Schichtfortschritt direkt unter dem Timer
+- Schichtfortschritt direkt unter dem Timer, basierend auf der erfassten Arbeitszeit (nicht auf der Uhrzeit des Geräts)
 - Eigene Wochenend-Nettoarbeitszeit einstellbar; sie steuert Überstunden, Fortschritt und Schichtende-Erinnerung
 - Kennzeichnung von Wochenendschichten im Schichtverlauf
 - Verlauf abgeschlossener Schichten
@@ -158,3 +158,13 @@ Die Feiertage werden anhand des ausgewählten Landes und der ausgewählten Regio
 Der Quellcode (React + TypeScript) liegt in `web-source/`. Nach Änderungen `build-web.ps1` im Projektordner ausführen. Das Skript baut die Oberfläche und kopiert sie nach `app/src/main/assets/`. Die Dateien dort nicht von Hand bearbeiten.
 
 Voraussetzungen: Node.js LTS und pnpm (`npm install -g pnpm@10.6.5`). Die erste Installation braucht Internet.
+
+## Vorschau im Browser
+
+`preview.ps1` (im Projektordner) startet den Entwicklungsserver unter `http://localhost:5173`. Im Terminal von Android Studio:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\preview.ps1
+```
+
+Beenden mit `Strg+C`. Native Funktionen wie Android-Erinnerungen und Export bitte im Emulator oder auf dem Gerät testen.
