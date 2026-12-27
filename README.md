@@ -46,9 +46,9 @@ Eine Android-App zur Erfassung von Arbeitszeit, Pausen und Überstunden. Die App
 ## Voraussetzungen
 
 - Android Studio
-- Android SDK 35
+- Android SDK 36
 - JDK/JBR 21
-- Gradle 8.6
+- Gradle 9.6.0
 - Android-Gerät oder Emulator mit Android 8.0 (API 26) oder höher
 
 ## Projekt öffnen
@@ -136,9 +136,9 @@ Der Wert `0` deaktiviert den jeweiligen Hinweis. Die Erinnerungen werden für je
 
 - Kotlin Android-App
 - Android WebView für die Benutzeroberfläche
-- Gradle 8.6
-- Android Gradle Plugin 8.3
-- Kotlin 1.9
+- Gradle 9.6.0
+- Android Gradle Plugin 9.5.3
+- Kotlin 2.2.10
 - Android `AlarmManager` für lokale, zeitgesteuerte Erinnerungen
 - `BroadcastReceiver` zum Anzeigen der Benachrichtigungen
 - `BootReceiver` zur Wiederherstellung ausstehender Alarme nach einem Neustart
